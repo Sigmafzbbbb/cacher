@@ -1,0 +1,7 @@
+name = "cacher"
+main = "src/index.js"
+compatibility_date = "2025-10-12"
+
+[vars]
+CACHE_PATH_PREFIX = "/cache/"
+CACHE_TTL = "315360000"
